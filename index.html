@@ -843,7 +843,6 @@ function showLibraryArticle(id){
   var secs = a.sections.map(function(sec){
     return "<h2>" + esc(sec[0]) + "</h2>" + sec[1].map(function(p){ return "<p>" + esc(p) + "</p>"; }).join("");
   }).join("");
-  var srcs = a.sources.map(function(sr){ return '<li><a href="' + esc(sr[1]) + '" target="_blank" rel="noopener">' + esc(sr[0]) + "</a></li>"; }).join("");
   var rel = a.related.map(function(t){ return '<button type="button" data-topic="' + esc(t) + '">' + esc(t) + "</button>"; }).join("");
   readerBody.innerHTML =
     '<div class="reader-hero"><span class="badge badge-our">✓ Our Article — written for Pastloom</span><h1>' + esc(a.title) + '</h1><div class="wdesc">' + esc(a.category) + ' · Simple English · Our own article, not copied from Wikipedia</div></div>' +
@@ -854,8 +853,8 @@ function showLibraryArticle(id){
     '<div class="article">' + secs + "</div>" +
     '<div style="padding:0 18px"><div class="didyou" style="margin-left:auto;margin-right:auto"><b>Did you know?</b> ' + esc(a.didyou) + "</div></div>" +
     '<div style="max-width:860px;margin:0 auto;padding:0 18px 8px"><h3 class="serif" style="margin:20px 0 10px">Related topics</h3><div class="topics">' + rel + "</div></div>" +
-    '<div class="sources-box"><h3>Sources</h3><ul>' + srcs + '</ul><p style="color:var(--ink-soft);font-size:.9rem">This article was written in our own words, using these sources for facts. Tap a source to check it.</p></div>' +
-    '<div class="meta-dates"><span><strong>Source date:</strong> ' + LIB_DATE + '</span><span><strong>Reviewed:</strong> ' + (a.rev || LIB_DATE) + '</span><span><strong>Type:</strong> Our Article</span></div>' +
+    '<div class="sources-box"><h3>Pastloom Research Note</h3><p style="color:var(--ink-soft);font-size:.95rem">This article was researched from published history sources, written in simple words by Pastloom, and reviewed on ' + (a.rev || LIB_DATE) + '.</p></div>' +
+    '<div class="meta-dates"><span><strong>Type:</strong> Our Article</span></div>' +
     '<div class="reader-foot" style="margin-top:18px"><button class="btn2" type="button" id="reportBtn">Report an error in this article</button></div>' +
     '<div class="report-panel" id="reportPanel"><div class="inner"><p style="margin-top:0"><strong>Tell us what is wrong</strong> — a wrong date, a spelling mistake, or anything unclear. Write it below, then send it via the contact form — your report is copied for you, so you can paste it into the form — or copy it yourself.</p><textarea id="reportText" placeholder="Write the problem here…"></textarea><div class="row"><button type="button" class="mail" id="reportMail">Send via contact form</button><button type="button" class="copy" id="reportCopy">Copy my report</button><span id="reportMsg" style="align-self:center;color:var(--teal);font-weight:700"></span></div></div></div>' +
     '<div style="height:50px"></div>';
