@@ -360,23 +360,10 @@
               <button class="go" type="submit">Search</button>
             </div>
             <div class="suggest" id="suggestBox" role="listbox" aria-label="Search suggestions"></div>
-            <div class="lang-select">
-              <label for="langSel">Read articles in</label>
-              <select id="langSel">
-                <option value="en">English</option>
-                <option value="ur">اردو (Urdu)</option>
-                <option value="hi">हिन्दी (Hindi)</option>
-                <option value="ar">العربية (Arabic)</option>
-                <option value="es">Español</option>
-                <option value="fr">Français</option>
-                <option value="de">Deutsch</option>
-              </select>
-              <div class="hero-actions" style="margin-top:0">
-                <button type="button" class="btn-ghost" id="randomBtn">Surprise me — open a random article</button>
-                <a class="btn-ghost" href="#timeline" style="text-decoration:none;display:inline-flex;align-items:center">World History Timeline →</a>
-              </div>
+            <div class="hero-actions">
+              <button type="button" class="btn-ghost" id="randomBtn">Surprise me — open a random article</button>
+              <a class="btn-ghost" href="#timeline" style="text-decoration:none;display:inline-flex;align-items:center">World History Timeline →</a>
             </div>
-            <p class="lang-note">This selector changes the language of Wikipedia (External Source) articles — 348 Wikipedia languages are in the list. Our own articles (with the OUR ARTICLE badge) are written in English; inside any of them, use “Read in your language” for an automatic Google Translate version.</p>
             <div class="chips" id="tryChips">
               <span>Try:</span>
             </div>
@@ -388,10 +375,10 @@
       </div>
       <div class="wrap">
         <div class="hero-stats">
-          <div><b>7 million +</b>Wikipedia articles in English alone</div>
-          <div><b>348</b>languages on Wikipedia</div>
+          <div><b>1,012</b>original articles in our library</div>
+          <div><b>Simple English</b>history in words anyone can follow</div>
           <div><b>Every part of history</b>heroes · wars · empires · science · animals</div>
-          <div><b>Free, always</b>powered by Wikipedia</div>
+          <div><b>Free, always</b>no sign-up, no paywall</div>
         </div>
       </div>
     </header>
@@ -428,7 +415,7 @@
         <div class="sec-head">
           <div>
             <h2>Our Library — our own simple articles</h2>
-            <p>These 1,012 articles were written for Pastloom in simple, easy English, all about history and its subtopics. They are different from Wikipedia articles: look for the green <strong>OUR ARTICLE</strong> badge. Everything else on this site is marked <strong>EXTERNAL SOURCE</strong>.</p>
+            <p>These 1,012 articles were written for Pastloom in simple, easy English, all about history and its subtopics. Every article on this site is our own — researched from published sources, checked before publishing, and marked with the green OUR ARTICLE badge.</p>
           </div>
         </div>
         <div class="rule"></div>
@@ -480,24 +467,12 @@
       <section class="block" id="today">
         <div class="sec-head">
           <div>
-            <h2>Today — history highlights</h2>
-            <p id="todaySub">The featured article, picture of the day and most-read stories — refreshed daily from Wikipedia.</p>
+            <h2>Featured today — from our library</h2>
+            <p>A fresh pick from our own library every day — all articles written by Pastloom.</p>
           </div>
         </div>
         <div class="rule"></div>
-        <div id="featBox"><div class="status">Today&rsquo;s highlights are loading from Wikipedia&hellip; Meanwhile, explore the <a href="#timeline">World History Timeline</a> or <a href="articles/">browse all 1,012 Pastloom articles</a>.</div></div>
-      </section>
-
-      <!-- ================= ON THIS DAY ================= -->
-      <section class="block" id="onthisday">
-        <div class="sec-head">
-          <div>
-            <h2>On this day in history</h2>
-            <p id="otdSub">Events that happened on this date, across the centuries.</p>
-          </div>
-        </div>
-        <div class="rule"></div>
-        <div id="otdBox"><div class="status">Today&rsquo;s events are loading&hellip; Meanwhile, explore the <a href="#timeline">World History Timeline</a>.</div></div>
+        <div id="featBox"></div>
       </section>
 
       <!-- ================= A TO Z ================= -->
@@ -505,7 +480,7 @@
         <div class="sec-head">
           <div>
             <h2>Browse A to Z</h2>
-            <p>Tap a letter to see articles whose names begin with it — from Aardvark to Zeus.</p>
+            <p>Tap a letter to browse our own library, letter by letter.</p>
           </div>
         </div>
         <div class="rule"></div>
@@ -517,7 +492,7 @@
         <div class="sec-head">
           <div>
             <h2>Explore — good places to start</h2>
-            <p>Some of the most fascinating articles in the world — tap any topic to open it.</p>
+            <p>Some of the most fascinating articles in our library — tap any topic to open it.</p>
           </div>
         </div>
         <div class="rule"></div>
@@ -540,7 +515,7 @@
     <footer>
       <div class="wrap">
         <b>About Pastloom</b>
-        <p>Two kinds of articles live here. <strong>Our Library</strong> articles are Pastloom&rsquo;s own — prepared for this site in simple English, researched from published sources and checked before publishing, and marked <strong>OUR ARTICLE</strong>. <strong>External Source</strong> articles are drawn live from <a href="https://www.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a>, the free encyclopedia written by volunteers around the world, under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike (CC BY-SA) license</a> — each one links back to its original on Wikipedia, where you can see its authors and history.</p>
+        <p>Our Library articles are Pastloom&rsquo;s own — prepared for this site in simple English, researched from published sources and checked before publishing, and marked <strong>OUR ARTICLE</strong>. Pastloom does not republish articles from other websites: everything you read here is our own writing, and our library grows over time.</p>
         <p id="footNote">This is a history website: every topic here is history or a part of history — people and heroes, countries, wars, civilisations, empires, the history of science, animals in history, inventions and everyday life in the past.</p>
         <p class="browse-all"><a href="https://pastloom.github.io/pastloom/articles/">Browse all 1,012 articles A–Z</a></p>
         <nav class="trust-links" aria-label="About and policies">
@@ -585,89 +560,21 @@
     <script src="library.js"></script>
 <script>
 "use strict";
-/* ============ Pastloom — live Wikipedia engine + our library ============ */
-var LANG = "en";
+/* ============ Pastloom — our library ============ */
 var WIKI_LANGS = [["en","English","English"],["ab","аԥсшәа","Abkhazian"],["ace","Acèh","Acehnese"],["ady","адыгабзэ","Adyghe"],["aa","Qafár af","Afar"],["af","Afrikaans","Afrikaans"],["ak","Akan","Akan"],["sq","shqip","Albanian"],["gsw","Alemannisch","Alemannic"],["am","አማርኛ","Amharic"],["ami","Pangcah","Amis"],["anp","अंगिका","Angika"],["ar","العربية","Arabic"],["an","aragonés","Aragonese"],["rki","ရခိုင်","Arakanese"],["arc","ܐܪܡܝܐ","Aramaic"],["hy","հայերեն","Armenian"],["rup","armãneashti","Aromanian"],["frp","arpetan","Arpitan"],["as","অসমীয়া","Assamese"],["ast","asturianu","Asturian"],["tay","Tayal","Atayal"],["atj","Atikamekw","Atikamekw"],["av","авар","Avaric"],["awa","अवधी","Awadhi"],["ay","Aymar aru","Aymara"],["az","azərbaycanca","Azerbaijani"],["ban","Basa Bali","Balinese"],["bm","bamanankan","Bambara"],["bn","বাংলা","Bangla"],["bjn","Banjar","Banjar"],["map-bms","Basa Banyumasan","Banyumasan"],["ba","башҡортса","Bashkir"],["eu","euskara","Basque"],["btm","Batak Mandailing","Batak Mandailing"],["bbc","Batak Toba","Batak Toba"],["bar","Boarisch","Bavarian"],["be","беларуская","Belarusian"],["be-tarask","беларуская (тарашкевіца)","Belarusian (Taraškievica orthography)"],["bew","Betawi","Betawi"],["bh","भोजपुरी","Bhojpuri"],["bpy","বিষ্ণুপ্রিয়া মণিপুরী","Bishnupriya"],["bi","Bislama","Bislama"],["bol","bòo pìkkà","Bole"],["bs","bosanski","Bosnian"],["br","brezhoneg","Breton"],["bug","Basa Ugi","Buginese"],["bg","български","Bulgarian"],["my","မြန်မာဘာသာ","Burmese"],["yue","粵語","Cantonese"],["ca","català","Catalan"],["ceb","Cebuano","Cebuano"],["bcl","Bikol Central","Central Bikol"],["dtp","Kadazandusun","Central Dusun"],["knc","Yerwa Kanuri","Central Kanuri"],["ckb","کوردی","Central Kurdish"],["ch","Chamoru","Chamorro"],["cbk-zam","Chavacano de Zamboanga","Chavacano"],["ce","нохчийн","Chechen"],["chr","ᏣᎳᎩ","Cherokee"],["chy","Tsetsêhestâhese","Cheyenne"],["zh","中文","Chinese"],["cho","Chahta anumpa","Choctaw"],["cu","словѣньскъ / ⰔⰎⰑⰂⰡⰐⰠⰔⰍⰟ","Church Slavic"],["cv","чӑвашла","Chuvash"],["ksh","Ripoarisch","Colognian"],["kw","kernowek","Cornish"],["co","corsu","Corsican"],["cr","Nēhiyawēwin / ᓀᐦᐃᔭᐍᐏᐣ","Cree"],["crh","qırımtatarca","Crimean Tatar"],["hr","hrvatski","Croatian"],["cs","čeština","Czech"],["dag","dagbanli","Dagbani"],["da","dansk","Danish"],["diq","Zazaki","Dimli"],["din","Thuɔŋjäŋ","Dinka"],["dv","ދިވެހިބަސް","Divehi"],["dty","डोटेली","Doteli"],["nl","Nederlands","Dutch"],["dz","ཇོང་ཁ","Dzongkha"],["mhr","олык марий","Eastern Mari"],["arz","مصرى","Egyptian Arabic"],["eml","emiliàn e rumagnòl","Emiliano-Romagnolo"],["myv","эрзянь","Erzya"],["eo","Esperanto","Esperanto"],["et","eesti","Estonian"],["ee","eʋegbe","Ewe"],["ext","estremeñu","Extremaduran"],["fat","mfantse","Fanti"],["fo","føroyskt","Faroese"],["hif","Fiji Hindi","Fiji Hindi"],["fj","Na Vosa Vakaviti","Fijian"],["fi","suomi","Finnish"],["fon","fɔ̀ngbè","Fon"],["gur","farefare","Frafra"],["fr","français","French"],["fur","furlan","Friulian"],["ff","Fulfulde","Fula"],["gag","Gagauz","Gagauz"],["gl","galego","Galician"],["gan","贛語","Gan"],["lg","Luganda","Ganda"],["ka","ქართული","Georgian"],["de","Deutsch","German"],["gpe","Ghanaian Pidgin","Ghanaian Pidgin"],["glk","گیلکی","Gilaki"],["gom","गोंयची कोंकणी / Gõychi Konknni","Goan Konkani"],["gor","Bahasa Hulontalo","Gorontalo"],["got","𐌲𐌿𐍄𐌹𐍃𐌺","Gothic"],["el","Ελληνικά","Greek"],["gn","Avañe'ẽ","Guarani"],["gcr","kriyòl gwiyannen","Guianan Creole"],["gu","ગુજરાતી","Gujarati"],["guw","gungbe","Gun"],["ht","Kreyòl ayisyen","Haitian Creole"],["hak","客家語 / Hak-kâ-ngî","Hakka Chinese"],["ha","Hausa","Hausa"],["haw","Hawaiʻi","Hawaiian"],["he","עברית","Hebrew"],["hz","Otsiherero","Herero"],["hi","हिन्दी","Hindi"],["ho","Hiri Motu","Hiri Motu"],["hu","magyar","Hungarian"],["iba","Jaku Iban","Iban"],["is","íslenska","Icelandic"],["io","Ido","Ido"],["igl","Igala","Igala"],["ig","Igbo","Igbo"],["ilo","Ilokano","Iloko"],["smn","anarâškielâ","Inari Sami"],["id","Bahasa Indonesia","Indonesian"],["inh","гӀалгӀай","Ingush"],["ia","interlingua","Interlingua"],["ie","Interlingue","Interlingue"],["isv","medžuslovjansky","Interslavic"],["iu","ᐃᓄᒃᑎᑐᑦ / inuktitut","Inuktitut"],["ik","Iñupiatun","Inupiaq"],["ga","Gaeilge","Irish"],["it","italiano","Italian"],["jam","Patois","Jamaican Creole English"],["ja","日本語","Japanese"],["jv","Jawa","Javanese"],["kaj","Jju","Jju"],["kbd","адыгэбзэ","Kabardian"],["kbp","Kabɩyɛ","Kabiye"],["kab","Taqbaylit","Kabyle"],["kl","kalaallisut","Kalaallisut"],["xal","хальмг","Kalmyk"],["kn","ಕನ್ನಡ","Kannada"],["kr","kanuri","Kanuri"],["kaa","Qaraqalpaqsha","Kara-Kalpak"],["krc","къарачай-малкъар","Karachay-Balkar"],["kai","Karai-karai","Karekare"],["ks","کٲشُر","Kashmiri"],["csb","kaszëbsczi","Kashubian"],["kk","қазақша","Kazakh"],["km","ភាសាខ្មែរ","Khmer"],["ki","Gĩkũyũ","Kikuyu"],["rw","Ikinyarwanda","Kinyarwanda"],["kge","Kumoring","Komering"],["kv","коми","Komi"],["koi","перем коми","Komi-Permyak"],["kg","Kongo","Kongo"],["ko","한국어","Korean"],["avk","Kotava","Kotava"],["kj","Kwanyama","Kuanyama"],["ku","kurdî","Kurdish"],["kus","Kʋsaal","Kusaal"],["ky","кыргызча","Kyrgyz"],["lld","Ladin","Ladin"],["lad","Ladino","Ladino"],["lbe","лакку","Lak"],["lo","ລາວ","Lao"],["ltg","latgaļu","Latgalian"],["la","Latina","Latin"],["lv","latviešu","Latvian"],["lez","лезги","Lezghian"],["lij","Ligure","Ligurian"],["li","Limburgs","Limburgish"],["ln","lingála","Lingala"],["lfn","Lingua Franca Nova","Lingua Franca Nova"],["lzh","文言","Literary Chinese"],["lt","lietuvių","Lithuanian"],["olo","livvinkarjala","Livvi-Karelian"],["jbo","la .lojban.","Lojban"],["lmo","lombard","Lombard"],["nds","Plattdüütsch","Low German"],["nds-nl","Nedersaksies","Low Saxon"],["dsb","dolnoserbski","Lower Sorbian"],["lb","Lëtzebuergesch","Luxembourgish"],["mk","македонски","Macedonian"],["mad","Madhurâ","Madurese"],["mag","मगही","Magahi"],["mai","मैथिली","Maithili"],["mg","Malagasy","Malagasy"],["ms","Bahasa Melayu","Malay"],["ml","മലയാളം","Malayalam"],["mt","Malti","Maltese"],["mni","ꯃꯤꯇꯩ ꯂꯣꯟ","Manipuri"],["gv","Gaelg","Manx"],["mr","मराठी","Marathi"],["mh","Ebon","Marshallese"],["mzn","مازِرونی","Mazanderani"],["min","Minangkabau","Minangkabau"],["cdo","閩東語 / Mìng-dĕ̤ng-ngṳ̄","Mindong"],["xmf","მარგალური","Mingrelian"],["nan","閩南語 / Bân-lâm-gí","Minnan"],["mwl","Mirandés","Mirandese"],["mdf","мокшень","Moksha"],["mnw","ဘာသာမန်","Mon"],["mn","монгол","Mongolian"],["ary","الدارجة","Moroccan Arabic"],["mos","moore","Mossi"],["mus","Mvskoke","Muscogee"],["mi","Māori","Māori"],["nah","Nāhuatl","Nahuatl"],["na","Dorerin Naoero","Nauru"],["nv","Diné bizaad","Navajo"],["ppl","Nawat","Nawat"],["ng","Oshiwambo","Ndonga"],["nap","Napulitano","Neapolitan"],["ne","नेपाली","Nepali"],["new","नेपाल भाषा","Newari"],["nia","Li Niha","Nias"],["pcm","Naijá","Nigerian Pidgin"],["nrm","Nouormand","Norman"],["frr","Nordfriisk","Northern Frisian"],["lrc","لۊری شومالی","Northern Luri"],["se","davvisámegiella","Northern Sami"],["nso","Sesotho sa Leboa","Northern Sotho"],["no","norsk","Norwegian"],["nn","norsk nynorsk","Norwegian Nynorsk"],["nov","Novial","Novial"],["nup","Nupe","Nupe"],["ny","Chi-Chewa","Nyanja"],["nqo","ߒߞߏ","N’Ko"],["ann","Obolo","Obolo"],["oc","occitan","Occitan"],["or","ଓଡ଼ିଆ","Odia"],["ang","Ænglisc","Old English"],["om","Oromoo","Oromo"],["os","ирон","Ossetic"],["blk","ပအိုဝ်ႏဘာႏသာႏ","Pa'O"],["pwn","pinayuanan","Paiwan"],["pfl","Pälzisch","Palatine German"],["pi","पालि","Pali"],["pam","Kapampangan","Pampanga"],["pag","Pangasinan","Pangasinan"],["rsk","руски","Pannonian Rusyn"],["pap","Papiamentu","Papiamento"],["ps","پښتو","Pashto"],["pdc","Deitsch","Pennsylvania German"],["fa","فارسی","Persian"],["pcd","Picard","Picard"],["pms","Piemontèis","Piedmontese"],["pih","Norfuk / Pitkern","Pitcairn-Norfolk"],["pl","polski","Polish"],["pnt","Ποντιακά","Pontic"],["pt","português","Portuguese"],["pa","ਪੰਜਾਬੀ","Punjabi"],["qu","Runa Simi","Quechua"],["ro","română","Romanian"],["rm","rumantsch","Romansh"],["rn","ikirundi","Rundi"],["bxr","буряад","Russia Buriat"],["ru","русский","Russian"],["rue","русиньскый","Rusyn"],["szy","Sakizaya","Sakizaya"],["sm","Gagana Samoa","Samoan"],["sgs","žemaitėška","Samogitian"],["sg","Sängö","Sango"],["sa","संस्कृतम्","Sanskrit"],["sat","ᱥᱟᱱᱛᱟᱲᱤ","Santali"],["skr","سرائیکی","Saraiki"],["sc","sardu","Sardinian"],["stq","Seeltersk","Saterland Frisian"],["sco","Scots","Scots"],["gd","Gàidhlig","Scottish Gaelic"],["sr","српски / srpski","Serbian"],["sh","srpskohrvatski / српскохрватски","Serbo-Croatian"],["shn","တႆး","Shan"],["sn","chiShona","Shona"],["ii","ꆇꉙ","Sichuan Yi"],["scn","sicilianu","Sicilian"],["szl","ślůnski","Silesian"],["simple","Simple English","Simple English"],["sd","سنڌي","Sindhi"],["si","සිංහල","Sinhala"],["sk","slovenčina","Slovak"],["sl","slovenščina","Slovenian"],["so","Soomaaliga","Somali"],["azb","تۆرکجه","South Azerbaijani"],["nr","isiNdebele seSewula","South Ndebele"],["alt","алтай тил","Southern Altai"],["dga","Dagaare","Southern Dagaare"],["st","Sesotho","Southern Sotho"],["es","español","Spanish"],["srn","Sranantongo","Sranan Tongo"],["zgh","ⵜⴰⵎⴰⵣⵉⵖⵜ ⵜⴰⵏⴰⵡⴰⵢⵜ","Standard Moroccan Tamazight"],["su","Sunda","Sundanese"],["sw","Kiswahili","Swahili"],["ss","SiSwati","Swati"],["sv","svenska","Swedish"],["syl","ꠍꠤꠟꠐꠤ","Sylheti"],["shi","Taclḥit","Tachelhit"],["tl","Tagalog","Tagalog"],["ty","reo tahiti","Tahitian"],["tdd","ᥖᥭᥰ ᥖᥬᥲ ᥑᥨᥒᥰ","Tai Nuea"],["tg","тоҷикӣ","Tajik"],["tly","tolışi","Talysh"],["ta","தமிழ்","Tamil"],["roa-tara","tarandíne","Tarantino"],["trv","Seediq","Taroko"],["tt","татарча / tatarça","Tatar"],["te","తెలుగు","Telugu"],["tet","tetun","Tetum"],["th","ไทย","Thai"],["bo","བོད་ཡིག","Tibetan"],["tig","ትግሬ","Tigre"],["ti","ትግርኛ","Tigrinya"],["tpi","Tok Pisin","Tok Pisin"],["tok","toki pona","Toki Pona"],["to","lea faka-Tonga","Tongan"],["ts","Xitsonga","Tsonga"],["tn","Setswana","Tswana"],["tcy","ತುಳು","Tulu"],["tum","chiTumbuka","Tumbuka"],["tr","Türkçe","Turkish"],["tk","Türkmençe","Turkmen"],["tyv","тыва дыл","Tuvinian"],["tw","Twi","Twi"],["kcg","Tyap","Tyap"],["udm","удмурт","Udmurt"],["uk","українська","Ukrainian"],["hsb","hornjoserbsce","Upper Sorbian"],["ur","اردو","Urdu"],["ug","ئۇيغۇرچە / Uyghurche","Uyghur"],["uz","oʻzbekcha / ўзбекча","Uzbek"],["ve","Tshivenda","Venda"],["vec","vèneto","Venetian"],["vep","vepsän kel’","Veps"],["vi","Tiếng Việt","Vietnamese"],["rmy","romani čhib","Vlax Romani"],["vo","Volapük","Volapük"],["vro","võro","Võro"],["wa","walon","Walloon"],["war","Winaray","Waray"],["guc","wayuunaiki","Wayuu"],["cy","Cymraeg","Welsh"],["bdr","Bajau Sama","West Coast Bajau"],["vls","West-Vlams","West Flemish"],["hyw","Արեւմտահայերէն","Western Armenian"],["fy","Frysk","Western Frisian"],["mrj","кырык мары","Western Mari"],["pnb","پنجابی","Western Punjabi"],["wo","Wolof","Wolof"],["wuu","吴语","Wu"],["xh","isiXhosa","Xhosa"],["sah","саха тыла","Yakut"],["yi","ייִדיש","Yiddish"],["yo","Yorùbá","Yoruba"],["zea","Zeêuws","Zeelandic"],["za","Vahcuengh","Zhuang"],["zu","isiZulu","Zulu"]];
 var GT_CODES = ["ab","ace","af","ak","am","ar","as","awa","ay","az","ba","ban","bbc","be","bew","bg","bm","bn","br","bs","ca","ceb","ckb","co","crh","cs","cv","cy","da","de","din","dv","dz","ee","el","en","eo","es","et","eu","fa","ff","fi","fj","fr","fy","ga","gd","gl","gn","gom","gu","ha","haw","he","hi","hr","ht","hu","hy","id","ig","ilo","is","it","ja","ka","kk","km","kn","ko","ku","ky","la","lb","lg","li","lij","lmo","ln","lo","lt","ltg","lv","mai","mg","mi","min","mk","ml","mn","mr","ms","mt","my","ne","new","nl","no","nr","nso","ny","oc","om","or","pa","pag","pam","pap","pl","ps","pt","qu","rn","ro","ru","rw","sa","scn","sd","sg","shn","si","sk","sl","sm","sn","so","sq","sr","ss","st","su","sv","sw","szl","ta","te","tet","tg","th","ti","tk","tl","tn","tr","ts","tt","ug","uk","ur","uz","vi","xh","yi","yo","yue","zh","zu"];
 var GT_MAP = {"zh":"zh-CN"};
-var WIKI_CLOSED = ["aa","ak","cho","cr","ho","hz","ii","kj","kl","kr","lrc","mh","mus","na","ng","pih"];
-(function(){
-  var sel = document.getElementById("langSel");
-  if (!sel) return;
-  var cur = sel.value;
-  sel.innerHTML = "";
-  WIKI_LANGS.forEach(function(L){
-    if (WIKI_CLOSED.indexOf(L[0]) !== -1) return;
-    var o = document.createElement("option");
-    o.value = L[0];
-    o.textContent = (L[1] === L[2]) ? L[1] : L[1] + " (" + L[2] + ")";
-    sel.appendChild(o);
-  });
-  sel.value = cur;
-})();
-function host(){ return LANG + ".wikipedia.org"; }
-function apiUrl(params){
-  var q = Object.keys(params).map(function(k){ return encodeURIComponent(k) + "=" + encodeURIComponent(params[k]); }).join("&");
-  return "https://" + host() + "/w/api.php?format=json&origin=*&" + q;
-}
-function restUrl(path){ return "https://" + host() + "/api/rest_v1/" + path; }
-function fetchJSON(url, timeoutMs){
-  var ctrl = ("AbortController" in window) ? new AbortController() : null;
-  var t = ctrl ? setTimeout(function(){ ctrl.abort(); }, timeoutMs || 15000) : null;
-  return fetch(url, ctrl ? { signal: ctrl.signal } : {}).then(function(r){
-    if (t) clearTimeout(t);
-    if (!r.ok) throw new Error("HTTP " + r.status);
-    return r.json();
-  });
-}
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
 function stripTags(s){ var d = document.createElement("div"); d.innerHTML = s || ""; return d.textContent || ""; }
-function wikiPageUrl(title){ return "https://" + host() + "/wiki/" + encodeURIComponent(String(title).replace(/ /g, "_")); }
 
 var $ = function(id){ return document.getElementById(id); };
 var resultsSection = $("resultsSection"), resultsBox = $("resultsBox"),
     resultsTitle = $("resultsTitle"), resultsSub = $("resultsSub"),
     loadMoreBtn = $("loadMoreBtn");
-var currentSearch = "", searchOffset = 0, searchBusy = false;
-
-/* ---------- result cards ---------- */
-function cardHTML(p){
-  var thumb = p.thumbnail ? '<img src="' + esc(p.thumbnail.source) + '" alt="" loading="lazy" />'
-                           : '<span class="ph">' + esc((p.title || "?").charAt(0)) + "</span>";
-  var desc = p.description ? '<div class="desc">' + esc(p.description) + "</div>" : "";
-  var ex = p.extract ? "<p>" + esc(p.extract) + "</p>" : "";
-  return '<button class="card" data-title="' + esc(p.title) + '">' +
-    '<span class="thumb">' + thumb + "</span>" +
-    '<span class="body"><span class="badge badge-ext">External Source · Wikipedia</span><h3>' + esc(p.title) + "</h3>" + desc + ex +
-    '<span class="open">Read article →</span></span></button>';
-}
-function renderCards(pages, append){
-  var html = pages.map(cardHTML).join("");
-  if (append) resultsBox.querySelector(".cards").insertAdjacentHTML("beforeend", html);
-  else resultsBox.innerHTML = '<div class="cards">' + html + "</div>";
-  bindCards(resultsBox);
-}
-function bindCards(scope){
-  var btns = scope.querySelectorAll("[data-title]");
-  for (var i = 0; i < btns.length; i++){
-    btns[i].addEventListener("click", function(){ openArticle(this.getAttribute("data-title")); });
-  }
-}
-function skeletons(n){
-  var s = "";
-  for (var i = 0; i < (n || 6); i++) s += '<div class="skel"><div class="a"></div><div class="b"></div><div class="c"></div></div>';
-  return '<div class="cards">' + s + "</div>";
-}
 function showStatus(msg, retryFn){
   resultsSection.hidden = false;
   resultsBox.innerHTML = '<div class="status">' + esc(msg) + (retryFn ? '<br /><button type="button" id="retryBtn">Try again</button>' : "") + "</div>";
   if (retryFn) $("retryBtn").addEventListener("click", retryFn);
-}
-function pagesFromQuery(data){
-  if (!data || !data.query || !data.query.pages) return [];
-  var arr = Object.keys(data.query.pages).map(function(k){ return data.query.pages[k]; });
-  arr.sort(function(a, b){ return (a.index || 0) - (b.index || 0); });
-  return arr.filter(function(p){ return p.title && p.ns === 0; });
 }
 
 /* ---------- results mode: hide the full library list while results show ---------- */
@@ -681,93 +588,53 @@ if (clearResultsBtn) clearResultsBtn.addEventListener("click", function(){
   if (librarySection){ librarySection.style.display = ""; librarySection.scrollIntoView({ behavior: "smooth", block: "start" }); }
 });
 
-/* ---------- search (generator=search, with thumbnails + intro) ---------- */
-function runSearch(q, append){
+/* ---------- search: our library only ---------- */
+function runSearch(q){
   q = (q || "").trim();
   if (!q) return;
-  if (!append){ currentSearch = q; searchOffset = 0; }
-  if (searchBusy) return;
-  searchBusy = true;
   resultsSection.hidden = false;
-  if (!append) enterResults();
-  resultsTitle.textContent = append ? resultsTitle.textContent : "Results for “" + q + "”";
-  resultsSub.textContent = "Our own articles appear first when we have one. Other results are External Source articles, live from Wikipedia.";
-  if (!append){ resultsBox.innerHTML = skeletons(6); loadMoreBtn.hidden = true; }
+  enterResults();
+  resultsTitle.textContent = "Results for “" + q + "”";
+  loadMoreBtn.hidden = true;
   resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
-  var params = {
-    action: "query", generator: "search", gsrsearch: q, gsrnamespace: 0,
-    gsrlimit: 18, prop: "pageimages|extracts|description|info", inprop: "url",
-    exintro: 1, explaintext: 1, exsentences: 3, pithumbsize: 500
-  };
-  if (append && searchOffset) params.gsroffset = searchOffset;
-  fetchJSON(apiUrl(params)).then(function(data){
-    searchBusy = false;
-    var pages = pagesFromQuery(data);
-    if (!pages.length && !append && !findLibrary(q).length){
-      showStatus("We don’t have our own article on “" + q + "” yet, and Wikipedia returned nothing for it either. Check the spelling, or try a shorter or more general word — for example “bird” instead of a full sentence.");
-      loadMoreBtn.hidden = true; return;
-    }
-    if (append && !pages.length){ loadMoreBtn.hidden = true; return; }
-    var libMatches = append ? [] : findLibrary(q);
-    if (!pages.length && libMatches.length){
-      resultsBox.innerHTML = '<div class="lib-grid">' + libMatches.map(libCardHTML).join("") + "</div>";
-      bindLibCards(resultsBox); loadMoreBtn.hidden = true; return;
-    }
-    renderCards(pages, append);
-    if (libMatches.length){
-      resultsBox.insertAdjacentHTML("afterbegin", '<div class="lib-first"><h3 class="lib-first-title">From our library — OUR ARTICLE</h3><div class="lib-grid">' + libMatches.map(libCardHTML).join("") + '</div></div><h3 class="lib-first-title serif">External Source results — Wikipedia</h3>');
-      bindLibCards(resultsBox);
-    }
-    if (!append && !libMatches.length){
-      resultsBox.insertAdjacentHTML("afterbegin", '<div class="lib-note" style="margin-bottom:16px"><strong>We don’t have our own article on this topic yet.</strong> Our library is still growing — meanwhile, here are the best matches from Wikipedia (External Source):</div>');
-    }
-    if (data.continue && data.continue.gsroffset != null){ searchOffset = data.continue.gsroffset; loadMoreBtn.hidden = false; }
-    else loadMoreBtn.hidden = true;
-  }).catch(function(){
-    searchBusy = false;
-    if (!append) showStatus("Could not reach Wikipedia just now. Check your internet connection and try again.", function(){ runSearch(q, false); });
-    else loadMoreBtn.hidden = true;
+  var libMatches = findLibrary(q);
+  if (libMatches.length){
+    resultsSub.textContent = "From our library — every article below is Pastloom's own, written in simple words.";
+    resultsBox.innerHTML = '<div class="lib-grid">' + libMatches.map(libCardHTML).join("") + "</div>";
+    bindLibCards(resultsBox);
+    return;
+  }
+  resultsSub.textContent = "";
+  var popularTitles = ["Ancient Egypt", "Cleopatra", "World War II", "The Vikings", "Leonardo da Vinci", "The Roman Empire"];
+  var popular = [];
+  popularTitles.forEach(function(t){
+    var a = findLibraryByTitle(t);
+    if (a) popular.push(a);
   });
+  resultsBox.innerHTML = '<div class="lib-note" style="margin-bottom:16px">We don’t have an article on “' + esc(q) + '” yet. Pastloom is growing — new articles are added over time, and everything here is our own writing. Meanwhile, try one of these popular articles from our library:</div>' +
+    '<div class="lib-grid">' + popular.map(libCardHTML).join("") + "</div>";
+  bindLibCards(resultsBox);
 }
-loadMoreBtn.addEventListener("click", function(){ runSearch(currentSearch, true); });
 
-/* ---------- summaries for a known list of titles ---------- */
-function fetchSummaries(titles){
-  return fetchJSON(apiUrl({
-    action: "query", titles: titles.join("|"), redirects: 1,
-    prop: "pageimages|extracts|description|info", inprop: "url",
-    exintro: 1, explaintext: 1, exsentences: 3, pithumbsize: 500
-  })).then(function(data){
-    var pages = pagesFromQuery(data);
-    var byTitle = {};
-    pages.forEach(function(p){ byTitle[p.title.toLowerCase()] = p; });
-    var ordered = [];
-    titles.forEach(function(t){
-      var p = byTitle[t.toLowerCase()];
-      if (p) ordered.push(p);
-    });
-    return ordered.length ? ordered : pages;
-  });
-}
+/* ---------- title lists (categories): our library only ---------- */
 function loadTitleList(heading, sub, titles, libCat){
   resultsSection.hidden = false;
   enterResults();
   resultsTitle.textContent = heading;
   resultsSub.textContent = sub || "";
-  resultsBox.innerHTML = skeletons(6);
   loadMoreBtn.hidden = true;
   resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
-  var lib = libCat ? LIBRARY.filter(function(a){ return a.catKey === libCat; }) : [];
-  fetchSummaries(titles).then(function(pages){
-    var libHTML = lib.length ? '<div class="lib-first"><h3 class="lib-first-title">Our own articles first — OUR ARTICLE</h3><div class="lib-grid">' + lib.map(libCardHTML).join("") + "</div></div>" : "";
-    if (!pages.length && !lib.length){ showStatus("Could not load these articles right now. Please try again."); return; }
-    if (!pages.length){ resultsBox.innerHTML = libHTML; bindLibCards(resultsBox); return; }
-    resultsBox.innerHTML = libHTML + '<div class="cards">' + pages.map(cardHTML).join("") + "</div>";
-    bindLibCards(resultsBox); bindCards(resultsBox);
-  }).catch(function(){
-    if (lib.length){ resultsBox.innerHTML = '<div class="lib-first"><div class="lib-grid">' + lib.map(libCardHTML).join("") + "</div></div>" + '<div class="status">External Source articles could not be loaded right now — our own articles above still work.</div>'; bindLibCards(resultsBox); }
-    else showStatus("Could not reach Wikipedia just now. Check your connection and try again.");
+  var seen = {}, lib = [];
+  if (libCat) LIBRARY.forEach(function(a){
+    if (a.catKey === libCat && !seen[a.id]){ seen[a.id] = 1; lib.push(a); }
   });
+  (titles || []).forEach(function(t){
+    var a = findLibraryByTitle(t);
+    if (a && !seen[a.id]){ seen[a.id] = 1; lib.push(a); }
+  });
+  if (!lib.length){ showStatus("We don’t have articles in this subject yet — our library is still growing."); return; }
+  resultsBox.innerHTML = '<div class="lib-grid">' + lib.map(libCardHTML).join("") + "</div>";
+  bindLibCards(resultsBox);
 }
 
 
@@ -825,7 +692,7 @@ function findLibraryByTitle(title){
 }
 function openTopic(title){
   var a = findLibraryByTitle(title);
-  if (a) openLibraryArticle(a.id); else openArticle(title);
+  if (a) openLibraryArticle(a.id); else runSearch(title);
 }
 function openLibraryArticle(id){
   if (!id) return;
@@ -1072,13 +939,13 @@ var azBox = $("azBox");
     enterResults();
     resultsTitle.textContent = "Articles beginning with “" + L + "”";
     resultsSub.textContent = "Tap any article to read it.";
-    resultsBox.innerHTML = skeletons(6); loadMoreBtn.hidden = true;
+    loadMoreBtn.hidden = true;
     resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
-    fetchJSON(apiUrl({ action: "query", list: "prefixsearch", pssearch: L, psnamespace: 0, pslimit: 24 })).then(function(data){
-      var titles = ((data.query && data.query.prefixsearch) || []).map(function(x){ return x.title; });
-      if (!titles.length){ showStatus("No articles found for this letter."); return; }
-      return fetchSummaries(titles).then(function(pages){ renderCards(pages, false); });
-    }).catch(function(){ showStatus("Could not reach Wikipedia just now. Please try again."); });
+    var matches = LIBRARY.filter(function(a){ return a.title.toUpperCase().indexOf(L) === 0; });
+    if (!matches.length){ showStatus("We don’t have an article beginning with that letter yet."); return; }
+    matches.sort(function(x, y){ return x.title < y.title ? -1 : 1; });
+    resultsBox.innerHTML = '<div class="lib-grid">' + matches.map(libCardHTML).join("") + "</div>";
+    bindLibCards(resultsBox);
   });
   azBox.appendChild(b);
 });
@@ -1088,7 +955,7 @@ var form = $("searchForm"), input = $("searchInput"), suggestBox = $("suggestBox
 form.addEventListener("submit", function(e){
   e.preventDefault();
   hideSuggest();
-  runSearch(input.value, false);
+  runSearch(input.value);
 });
 var sugTimer = null, sugItems = [], sugActive = -1;
 function hideSuggest(){ suggestBox.classList.remove("open"); suggestBox.innerHTML = ""; sugItems = []; sugActive = -1; }
@@ -1097,22 +964,21 @@ input.addEventListener("input", function(){
   clearTimeout(sugTimer);
   if (q.length < 2){ hideSuggest(); return; }
   sugTimer = setTimeout(function(){
-    fetchJSON(apiUrl({ action: "opensearch", search: q, limit: 8, namespace: 0 })).then(function(data){
-      var titles = data[1] || [], descs = data[2] || [];
-      if (!titles.length){ hideSuggest(); return; }
-      sugItems = titles;
-      suggestBox.innerHTML = titles.map(function(t, i){
-        return '<button type="button" role="option" data-i="' + i + '"><span><span class="t">' + esc(t) + '</span><br /><span class="d">' + esc(descs[i] || "") + "</span></span></button>";
-      }).join("");
-      suggestBox.classList.add("open");
-      var btns = suggestBox.querySelectorAll("button");
-      for (var i = 0; i < btns.length; i++){
-        btns[i].addEventListener("click", function(){
-          var t = sugItems[Number(this.getAttribute("data-i"))];
-          hideSuggest(); input.value = t; openArticle(t);
-        });
-      }
-    }).catch(function(){});
+    var matches = findLibrary(q).slice(0, 8);
+    if (!matches.length){ hideSuggest(); return; }
+    sugItems = matches;
+    sugActive = -1;
+    suggestBox.innerHTML = matches.map(function(a, i){
+      return '<button type="button" role="option" data-i="' + i + '"><span><span class="t">' + esc(a.title) + '</span><br /><span class="d">' + esc(a.category) + "</span></span></button>";
+    }).join("");
+    suggestBox.classList.add("open");
+    var btns = suggestBox.querySelectorAll("button");
+    for (var i = 0; i < btns.length; i++){
+      btns[i].addEventListener("click", function(){
+        var a = sugItems[Number(this.getAttribute("data-i"))];
+        hideSuggest(); input.value = a.title; openLibraryArticle(a.id);
+      });
+    }
   }, 220);
 });
 input.addEventListener("keydown", function(e){
@@ -1124,7 +990,7 @@ input.addEventListener("keydown", function(e){
     for (var i = 0; i < btns.length; i++) btns[i].classList.toggle("active", i === sugActive);
   } else if (e.key === "Enter" && sugActive >= 0){
     e.preventDefault();
-    var t = sugItems[sugActive]; hideSuggest(); input.value = t; openArticle(t);
+    var a = sugItems[sugActive]; hideSuggest(); input.value = a.title; openLibraryArticle(a.id);
   } else if (e.key === "Escape"){ hideSuggest(); }
 });
 document.addEventListener("click", function(e){ if (!form.contains(e.target)) hideSuggest(); });
@@ -1133,90 +999,32 @@ document.addEventListener("click", function(e){ if (!form.contains(e.target)) hi
 (function(){
   var qs = "";
   try { qs = new URLSearchParams(window.location.search).get("s") || ""; } catch(e){}
-  if (qs){ input.value = qs; runSearch(qs, false); }
+  if (qs){ input.value = qs; runSearch(qs); }
 })();
 
-/* ---------- language ---------- */
-$("langSel").addEventListener("change", function(){
-  LANG = this.value;
-  document.documentElement.lang = LANG;
-  loadFeatured();
-});
-
-/* ---------- random article ---------- */
+/* ---------- random article: a surprise from our own library ---------- */
 $("randomBtn").addEventListener("click", function(){
-  fetchJSON(restUrl("page/random/summary")).then(function(s){
-    if (s && s.title) openArticle(s.title);
-  }).catch(function(){ runSearch("Special:Random", false); });
+  if (!LIBRARY.length) return;
+  var a = LIBRARY[Math.floor(Math.random() * LIBRARY.length)];
+  openLibraryArticle(a.id);
 });
 
-/* ---------- featured feed: today ---------- */
-function fmtDate(d){ return d.getFullYear() + "/" + String(d.getMonth() + 1).padStart(2, "0") + "/" + String(d.getDate()).padStart(2, "0"); }
-function loadFeatured(){
-  var featBox = $("featBox"), otdBox = $("otdBox");
-  featBox.innerHTML = '<div class="status">Loading today\'s page…</div>';
-  otdBox.innerHTML = '<div class="status">Loading…</div>';
-  var today = new Date();
-  $("todaySub").textContent = "The featured article, picture of the day and most-read stories for " +
-    today.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" }) + " — from Wikipedia.";
-  $("otdSub").textContent = "Events that happened on " + today.toLocaleDateString(undefined, { day: "numeric", month: "long" }) + ", across the centuries.";
-  fetchJSON(restUrl("feed/featured/" + fmtDate(today)), 20000).then(function(f){ renderFeatured(f); })
-  .catch(function(){
-    var y = new Date(Date.now() - 86400000);
-    fetchJSON(restUrl("feed/featured/" + fmtDate(y)), 20000).then(function(f){ renderFeatured(f); })
-    .catch(function(){
-      featBox.innerHTML = '<div class="status">Today\'s page could not be loaded. The search above still reaches every article on Wikipedia.</div>';
-      otdBox.innerHTML = '<div class="status">Could not load today\'s events right now.</div>';
-    });
-  });
-}
-function renderFeatured(f){
-  var featBox = $("featBox"), otdBox = $("otdBox");
-  var html = "";
-  if (f.tfa){
-    var t = f.tfa;
-    html += '<div class="feat-grid"><button class="feat-main" data-title="' + esc(t.titles.normalized || t.title) + '">' +
-      (t.thumbnail ? '<span class="thumb" style="display:block"><img src="' + esc(t.thumbnail.source) + '" alt="" /></span>' : "") +
-      '<span class="body" style="display:block"><span class="tag">Featured article of the day</span><h3>' + esc(t.titles.normalized || t.title) + "</h3>" +
-      (t.description ? '<p style="font-weight:600;color:var(--gold)">' + esc(t.description) + "</p>" : "") +
-      "<p>" + esc(t.extract || "") + "</p></span></button>" +
-      '<div class="feat-side">';
-    if (f.image){
-      var im = f.image;
-      html += '<button class="potd" data-title="' + esc((im.file_page || "").replace(/^.*wiki\//, "").replace(/_/g, " ").replace(/^File:/, "") || im.title || "") + '">' +
-        (im.thumbnail ? '<img src="' + esc(im.thumbnail.source) + '" alt="" />' : "") +
-        '<span class="body" style="display:block"><span class="tag">Picture of the day</span><h3>' + esc(stripTags(im.description && im.description.text ? im.description.text : im.title || "Picture of the day").slice(0, 90)) + "</h3>" +
-        "<p>" + esc(stripTags(im.description && im.description.text ? im.description.text : "")) + "</p></span></button>";
-    }
-    if (f.mostread && f.mostread.articles){
-      html += '<div class="mostread"><h3>Most read right now</h3><ol>';
-      f.mostread.articles.slice(0, 5).forEach(function(a){
-        var views = a.views ? '<span class="v">' + Number(a.views).toLocaleString() + " readers</span>" : "";
-        html += '<li><button type="button" data-title="' + esc(a.titles.normalized || a.title) + '"><span><span class="ttl">' + esc(a.titles.normalized || a.title) + "</span>" + views + "</span></button></li>";
-      });
-      html += "</ol></div>";
-    }
-    html += "</div></div>";
+/* ---------- featured today: a daily pick from our own library ---------- */
+(function renderDailyFeatured(){
+  var featBox = $("featBox");
+  if (!featBox || !LIBRARY.length) return;
+  var now = new Date();
+  var seed = now.getFullYear() * 10000 + (now.getMonth() + 1) * 100 + now.getDate();
+  var picks = [], used = {};
+  for (var i = 0; picks.length < 6 && i < LIBRARY.length * 2; i++){
+    var idx = (seed * 31 + i * 197) % LIBRARY.length;
+    if (!used[idx]){ used[idx] = 1; picks.push(LIBRARY[idx]); }
   }
-  featBox.innerHTML = html || '<div class="status">Today\'s page is not available yet — try the search above.</div>';
-  bindCards(featBox);
+  featBox.innerHTML = '<div class="lib-grid">' + picks.map(libCardHTML).join("") + "</div>";
+  bindLibCards(featBox);
+})();
 
-  if (f.onthisday && f.onthisday.length){
-    var evs = f.onthisday.filter(function(e){ return e.pages && e.pages.length; }).slice(0, 6);
-    otdBox.innerHTML = '<div class="otd">' + evs.map(function(e){
-      var pg = e.pages[0];
-      return '<button class="ev" data-title="' + esc(pg.titles.normalized || pg.title) + '"><span class="yr">' + esc(e.year) + "</span><p>" + esc(e.text || "") + "</p></button>";
-    }).join("") + "</div>";
-    bindCards(otdBox);
-  } else {
-    otdBox.innerHTML = '<div class="status">No events loaded for today.</div>';
-  }
-}
-loadFeatured();
-
-/* ---------- article reader (original presentation of Wikipedia content) ----------
-   Shows the article's lead, a contents outline, key facts and related topics here,
-   with a clear link to read the complete article on Wikipedia. Not a page copy. */
+/* ---------- article reader ---------- */
 var reader = $("reader"), readerBody = $("readerBody");
 var SITE_TITLE = document.title;
 var recentList = [];
@@ -1251,94 +1059,17 @@ function applyFs(){
 $("fsUp").addEventListener("click", function(){ fsLevel = Math.min(1, fsLevel + 1); applyFs(); });
 $("fsDown").addEventListener("click", function(){ fsLevel = Math.max(-1, fsLevel - 1); applyFs(); });
 
-function openArticle(title){
-  if (!title) return;
-  navTo("#wiki/" + encodeURIComponent(title));
-}
-function leaveToSearch(q){
-  navTo("#home");
-  runSearch(q, false);
-}
-function showWikiArticle(title){
-  if (!title) return;
-  rememberRecent(title);
-  document.title = title + " in Simple Words | Pastloom";
-  reader.classList.add("open");
-  document.body.style.overflow = "hidden";
-  reader.scrollTop = 0;
-  readerBody.innerHTML = '<div class="reader-hero"><div class="status">Opening “' + esc(title) + '”…</div></div>';
-  var enc = encodeURIComponent(String(title).replace(/ /g, "_"));
-  var summaryP = fetchJSON(restUrl("page/summary/" + enc), 20000);
-  var sectionsP = fetchJSON(apiUrl({ action: "parse", page: title, prop: "sections", formatversion: 2 }), 20000)
-    .then(function(d){ return (d && d.parse && d.parse.sections) || []; })
-    .catch(function(){ return []; });
-  var relatedP = fetchJSON(apiUrl({
-      action: "query", generator: "search", gsrsearch: "morelike:" + title, gsrnamespace: 0, gsrlimit: 6,
-      prop: "pageimages|description", pithumbsize: 300
-    }), 20000).then(function(d){ return pagesFromQuery(d); }).catch(function(){ return []; });
-
-  summaryP.then(function(s){
-    return sectionsP.then(function(sections){ return relatedP.then(function(related){ return { s: s, sections: sections, related: related }; }); });
-  }).then(function(r){
-    var s = r.s;
-    if (!s || s.type === "disambiguation" || !s.extract){
-      /* fall back to a plain search for the term */
-      leaveToSearch(title); return;
-    }
-    var dirAttr = s.dir ? ' dir="' + esc(s.dir) + '" lang="' + esc(s.lang || LANG) + '"' : "";
-    var img = s.originalimage ? s.originalimage.source : (s.thumbnail ? s.thumbnail.source : "");
-    var paras = String(s.extract).split(/\n+/).filter(function(x){ return x.trim(); })
-      .map(function(x){ return "<p>" + esc(x) + "</p>"; }).join("");
-    var tocItems = r.sections.filter(function(x){ return x.toclevel === 1; }).slice(0, 14);
-    var toc = "";
-    if (tocItems.length){
-      toc = '<div class="toc"><details><summary>In this article — ' + tocItems.length + ' main sections</summary>' +
-        tocItems.map(function(x){ return '<a href="' + esc(wikiPageUrl(s.title)) + "#" + esc(x.anchor) + '" target="_blank" rel="noopener">' + esc(x.line) + "</a>"; }).join("") +
-        "</details></div>";
-    }
-    var rel = "";
-    if (r.related.length){
-      rel = '<div style="max-width:860px;margin:0 auto;padding:0 18px 8px"><h3 class="serif" style="margin:18px 0 10px">Related topics</h3><div class="topics">' +
-        r.related.map(function(p){ return '<button type="button" data-title="' + esc(p.title) + '">' + esc(p.title) + "</button>"; }).join("") + "</div></div>";
-    }
-    var wikiUrl = s.content_urls && s.content_urls.desktop ? s.content_urls.desktop.page : wikiPageUrl(s.title);
-    var licenceUrl = "https://creativecommons.org/licenses/by-sa/4.0/";
-    readerBody.innerHTML =
-      '<div class="reader-hero"' + dirAttr + ">" +
-        '<span class="badge badge-ext">External Source — From Wikipedia, the free encyclopedia</span>' +
-        "<h1>" + esc(s.titles && s.titles.display ? stripTags(s.titles.display) : s.title) + "</h1>" +
-        (s.description ? '<div class="wdesc">' + esc(s.description) + "</div>" : "") +
-        '<div class="wiki-attrib"><strong>Attribution:</strong> This text is from <a href="' + esc(wikiUrl) + '" target="_blank" rel="noopener">Wikipedia, the free encyclopedia</a>, and is available under the <a href="' + esc(licenceUrl) + '" target="_blank" rel="noopener">Creative Commons Attribution-ShareAlike (CC BY-SA) licence</a>. You can read the <a href="' + esc(wikiUrl) + '" target="_blank" rel="noopener">original article on Wikipedia</a> to see its authors, references and full history.</div>' +
-        (img ? '<figure class="leadfig"><img class="lead" src="' + esc(img) + '" alt="' + esc(s.title || "") + '" /><figcaption class="credit">' + (s.description ? esc(s.description) + ' — ' : "") + 'lead image from the Wikipedia article. <a href="' + esc(wikiUrl) + '" target="_blank" rel="noopener">See the original article</a> for the image author and licence.</figcaption></figure>' : "") +
-      "</div>" + toc +
-      '<div class="article"' + dirAttr + ">" + paras + "</div>" + rel +
-      '<div class="reader-foot">' +
-        '<a class="btn" href="' + esc(s.content_urls && s.content_urls.desktop ? s.content_urls.desktop.page : wikiPageUrl(s.title)) + '" target="_blank" rel="noopener">Read the full article on Wikipedia →</a>' +
-        '<button class="btn2" type="button" id="readerSearchBtn">Search for more on this topic</button>' +
-      "</div>" +
-      '<div style="max-width:860px;margin:0 auto;padding:0 18px 50px"><p style="color:var(--ink-soft);font-size:.85rem">Text from Wikipedia, available under the <a href="' + esc(licenceUrl) + '" target="_blank" rel="noopener">CC BY-SA licence</a>. This page shows the article introduction, outline and related topics in our own layout — the complete article, its authors and references live in the <a href="' + esc(wikiUrl) + '" target="_blank" rel="noopener">original article on Wikipedia</a>.</p></div>';
-    applyFs();
-    bindCards(readerBody);
-    $("readerSearchBtn").addEventListener("click", function(){ leaveToSearch(s.title); });
-    reader.scrollTop = 0;
-  }).catch(function(){
-    readerBody.innerHTML = '<div class="reader-hero"><div class="status">This article could not be loaded. It may not exist in the selected language yet.<br /><button type="button" id="readerRetry">Try searching for it instead</button></div></div>';
-    $("readerRetry").addEventListener("click", function(){ leaveToSearch(title); });
-  });
-}
-
 /* ---------- trust pages (About, Contact, policies) ---------- */
 var TRUST_PAGES = {
   about: '<h1>About Pastloom</h1>' +
     '<p>Pastloom is an independent history website — the personal project of its founder, Iqra, created and built under her direction. Pastloom is not part of Wikipedia or the Wikimedia Foundation.</p>' +
     '<p>The idea is simple: all of history in one place — people and heroes, countries, wars, civilisations and empires, the history of science, animals in history, inventions, and everyday life in the past.</p>' +
-    '<h2>Two kinds of articles</h2>' +
-    '<p><strong>Our Library</strong> holds articles prepared for Pastloom in simple, easy English. They carry the green <strong>OUR ARTICLE</strong> badge.</p>' +
-    '<p>Everything else is found live through <strong>Wikipedia</strong> search, so that no history topic is ever missing — even a small one, like a baby bird. Those articles carry the <strong>EXTERNAL SOURCE</strong> badge, with clear credit and a link back to the original article on Wikipedia.</p>' +
+    '<h2>Our articles</h2>' +
+    '<p>Pastloom publishes only its own original articles, written in simple English. They carry the green <strong>OUR ARTICLE</strong> badge. Our library does not cover every topic yet — it grows over time, as new articles are researched, written and checked.</p>' +
     '<h2>How Pastloom articles are made</h2>' +
-    '<p>Every article in Our Library is prepared by researching published sources — encyclopedias, museums, universities and other trusted references. Before an article is published, it is checked and corrected, and its sources are listed at the bottom of the article so any reader can check the facts for themselves.</p>' +
+    '<p>Every article in Our Library is prepared by researching published sources — encyclopedias, museums, universities and other trusted references. Before an article is published, it is checked and corrected, and the sources it consulted are named in plain text at the bottom of the article so any reader can check the facts for themselves.</p>' +
     '<h2>Why Pastloom exists</h2>' +
-    '<p>History is often written in hard language that puts readers off. Pastloom tries to make the past easy and interesting for everyone, in words anyone can follow — while always showing honestly which articles are ours and which come from Wikipedia.</p>',
+    '<p>History is often written in hard language that puts readers off. Pastloom tries to make the past easy and interesting for everyone, in words anyone can follow — while naming the sources each article was checked against.</p>',
   contact: '<h1>Contact</h1>' +
     '<p>The best way to reach Pastloom is our <strong>contact form</strong>. It takes less than a minute, and every message is read.</p>' +
     '<p><a href="https://forms.gle/2MjiEPKseKa9a2fE9" target="_blank" rel="noopener"><strong>Open the contact form</strong></a></p>' +
@@ -1349,7 +1080,7 @@ var TRUST_PAGES = {
     '<p>We do not publish a personal email address on this page, and Pastloom will never ask for your password or payment details.</p>',
   editorial: '<h1>Editorial Policy</h1>' +
     '<p>This page explains, in simple words, how Pastloom articles are chosen, prepared and checked.</p>' +
-    '<ul><li>We cover only history and its parts — people, countries, wars, civilisations, science, animals, inventions and everyday life in the past.</li><li>Our own articles are prepared in simple, clear English that a young reader can follow.</li><li>Our own articles are prepared by researching published sources — encyclopedias, museums, universities and other trusted references.</li><li>Every article is checked and corrected before it is published, and every fact in our own articles is checked against the sources listed at the bottom of the article.</li><li>Our own articles are never copied from Wikipedia. When an article comes from Wikipedia, it is clearly marked <strong>EXTERNAL SOURCE</strong>, with credit and a link to the original.</li><li>Every one of our own articles shows a source date and a reviewed date.</li><li>When readers report a mistake, we check it and fix it — see our Corrections Policy.</li></ul>',
+    '<ul><li>We cover only history and its parts — people, countries, wars, civilisations, science, animals, inventions and everyday life in the past.</li><li>Our own articles are prepared in simple, clear English that a young reader can follow.</li><li>Our own articles are prepared by researching published sources — encyclopedias, museums, universities and other trusted references.</li><li>Every article is checked and corrected before it is published, and every fact in our own articles is checked against the sources listed at the bottom of the article.</li><li>Every article on Pastloom is our own, written for this site. We never copy or republish articles from Wikipedia or any other website.</li><li>Every one of our own articles shows a source date and a reviewed date.</li><li>When readers report a mistake, we check it and fix it — see our Corrections Policy.</li></ul>',
   corrections: '<h1>Corrections Policy</h1>' +
     '<p>Mistakes can happen in any history writing. We would rather hear about them and fix them than leave them wrong.</p>' +
     '<h2>How to report a mistake</h2>' +
@@ -1358,13 +1089,13 @@ var TRUST_PAGES = {
     '<ul><li>We read every report and check the point against the article’s sources.</li><li>If the report is right, we fix the article and update its reviewed date.</li><li>If the article is already correct, we leave it as it is — reports are checked, not blindly applied.</li><li>Fixes are made openly in the article itself. We do not hide changes.</li></ul>',
   sources: '<h1>Sources Policy</h1>' +
     '<p>Good history needs good sources. This page explains where the facts on Pastloom come from.</p>' +
-    '<ul><li>Every article in Our Library lists its sources at the bottom, with links, so anyone can check the facts for themselves.</li><li>We check facts against encyclopedias, museums, universities and other trusted references wherever we can.</li><li>External Source articles come from Wikipedia, written by its volunteer authors, and are shared under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA licence</a>. Every such article on Pastloom links to the original article and to the licence.</li><li>A source link shows where a fact was checked. It does not mean we agree with everything on that source’s page.</li></ul>',
+    '<ul><li>Every article in Our Library names the sources it consulted at the bottom of the article, in plain text, so anyone can check the facts for themselves.</li><li>We check facts against encyclopedias, museums, universities and other trusted references wherever we can.</li><li>Our researchers consult published references — encyclopedias (including Wikipedia), museum and university publications, and other trusted sources — and each article names the sources it consulted.</li><li>A source link shows where a fact was checked. It does not mean we agree with everything on that source’s page.</li></ul>',
   privacy: '<h1>Privacy Policy</h1>' +
     '<p>Pastloom is a simple reading website. It has no accounts and no sign-up.</p>' +
-    '<ul><li>We do not ask for your name, email address or password on this website, and we do not sell personal information.</li><li>This website does not run its own tracking or advertising cookies.</li><li>When you search or open an External Source article, your browser talks directly to Wikipedia to load the text and pictures. Wikipedia is run by the Wikimedia Foundation, and its own privacy policy applies to those requests.</li><li>The Report an Error tool sends nothing by itself. “Send via contact form” copies your report on your own device and opens our contact form in a new tab; nothing is sent until you paste it in and submit the form. The contact form is provided by Google Forms, and messages sent through it are handled under Google\'s privacy policy.</li><li>The fonts on this site load from Google Fonts, which may receive the standard information your browser sends with such a request.</li></ul>' +
+    '<ul><li>We do not ask for your name, email address or password on this website, and we do not sell personal information.</li><li>This website does not run its own tracking or advertising cookies.</li><li>When you use the “Read in your language” option inside one of our articles, the translation is produced by Google Translate in a new tab, and Google’s privacy policy applies to that request.</li><li>The Report an Error tool sends nothing by itself. “Send via contact form” copies your report on your own device and opens our contact form in a new tab; nothing is sent until you paste it in and submit the form. The contact form is provided by Google Forms, and messages sent through it are handled under Google\'s privacy policy.</li><li>The fonts on this site load from Google Fonts, which may receive the standard information your browser sends with such a request.</li></ul>' +
     '<p>If this policy ever changes, the new version will be published on this page.</p>',
   terms: '<h1>Terms of Use</h1>' +
-    '<ul><li>Pastloom is free to read, for learning and personal use.</li><li>Articles marked <strong>OUR ARTICLE</strong> are written by Pastloom. You may share links to them freely. If you quote them, please credit Pastloom and link back to the article.</li><li>Articles marked <strong>EXTERNAL SOURCE</strong> belong to their authors on Wikipedia and are available under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA licence</a>. If you reuse them, please follow that licence and credit the original article.</li><li>We work hard to keep facts correct, but history can be debated and mistakes can happen. For important school or work use, please check the sources listed with each article.</li><li>Please use this website kindly and lawfully.</li></ul>'
+    '<ul><li>Pastloom is free to read, for learning and personal use.</li><li>Articles marked <strong>OUR ARTICLE</strong> are written by Pastloom. You may share links to them freely. If you quote them, please credit Pastloom and link back to the article.</li><li>We work hard to keep facts correct, but history can be debated and mistakes can happen. For important school or work use, please check the sources listed with each article.</li><li>Please use this website kindly and lawfully.</li></ul>'
 };
 var trustReader = $("trustReader"), trustBody = $("trustBody");
 function openTrust(key){
@@ -1392,7 +1123,7 @@ for (var ti = 0; ti < trustBtns.length; ti++){
 
 /* ---------- shareable hash URLs + browser Back/Forward ----------
    Every library article:  #article/<id>     (e.g. #article/inca-empire)
-   Every Wikipedia article: #wiki/<title>
+   Old #wiki/<title> links open our own article with that title if we have one, otherwise home.
    Every category:          #category/<slug> (e.g. #category/ancient-civilisations)
    Every info page:         #page/<key>      (e.g. #page/about)
    Opening the page with one of these hashes opens that view directly,
@@ -1406,7 +1137,7 @@ function catBySlug(slug){
 function selectCategory(c){
   var all = catGrid.querySelectorAll(".cat");
   for (var i = 0; i < all.length; i++) all[i].classList.toggle("sel", CATEGORIES[i] === c);
-  loadTitleList(c.name, c.blurb + " Our own articles are shown first, then External Source articles from Wikipedia.", c.titles, c.name);
+  loadTitleList(c.name, c.blurb + " Every article below is Pastloom's own.", c.titles, c.name);
 }
 function navTo(hash){
   if (location.hash === hash) applyRoute();
@@ -1424,7 +1155,8 @@ function applyRoute(){
     var a = findLibraryById(LIB_ALIASES[rid] || rid);
     if (a){ closeTrust(); showLibraryArticle(a.id); return; }
   } else if ((m = h.match(/^#wiki\/(.+)$/))){
-    closeTrust(); showWikiArticle(decodeURIComponent(m[1])); return;
+    var wa = findLibraryByTitle(decodeURIComponent(m[1]));
+    if (wa){ closeTrust(); showLibraryArticle(wa.id); return; }
   } else if ((m = h.match(/^#category\/(.+)$/))){
     var c = catBySlug(decodeURIComponent(m[1]));
     closeReader(); closeTrust();
