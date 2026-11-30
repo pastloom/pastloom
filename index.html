@@ -642,7 +642,7 @@ function loadTitleList(heading, sub, titles, libCat){
 var LIB_DATE = "18 November 2026";
 /* LIBRARY data lives in library.js (loaded before this script) */
 function libCardHTML(a){
-  return '<button class="lib-card" data-lib="' + esc(a.id) + '">' + (a.img ? '<span class="thumb"><img src="' + esc(a.img.src) + '" alt="" loading="lazy" /></span>' : "") + '<span class="body"><span class="badge badge-our">✓ Our Article</span><span class="catlab">' + esc(a.category) + '</span><h3>' + esc(a.title) + '</h3><p>' + esc(a.simple[0]) + '</p><span class="open">Read our simple article →</span></span></button>';
+  return '<button class="lib-card" data-lib="' + esc(a.id) + '">' + (a.img ? '<span class="thumb"><img src="' + esc(a.img.src) + '" alt="" loading="lazy"' + (a.img.pos ? ' style="object-position:' + esc(a.img.pos) + '"' : '') + ' /></span>' : "") + '<span class="body"><span class="badge badge-our">✓ Our Article</span><span class="catlab">' + esc(a.category) + '</span><h3>' + esc(a.title) + '</h3><p>' + esc(a.simple[0]) + '</p><span class="open">Read our simple article →</span></span></button>';
 }
 function bindLibCards(scope){
   var btns = scope.querySelectorAll("[data-lib]");
@@ -652,20 +652,21 @@ function findLibrary(q){
   q = (q || "").toLowerCase().trim().replace(/\s+/g, " "); if (!q) return [];
   var STOP = { "the":1, "a":1, "an":1, "of":1, "in":1, "on":1, "and":1, "to":1 };
   var ROMAN = { "i":"1", "ii":"2", "iii":"3", "iv":"4", "v":"5", "vi":"6", "vii":"7", "viii":"8", "ix":"9", "x":"10", "xi":"11", "xii":"12" };
-  function core(s){ return s.toLowerCase().split(/[^a-z0-9]+/).filter(function(w){ return w && !STOP[w]; }).map(function(w){ return ROMAN[w] || w; }).join(" "); }
+  function core(s){ return s.toLowerCase().split(/[^a-z0-9]+/).filter(function(w){ return w && !STOP[w]; }).map(function(w){ w = ROMAN[w] || w; return (w.length > 3 && w.slice(-1) === "s" && w.slice(-2) !== "ss") ? w.slice(0, -1) : w; }).join(" "); }
   var qCore = core(q), qWords = qCore.split(" ").filter(function(w){ return w; });
   var scored = [];
   LIBRARY.forEach(function(a){
     var t = a.title.toLowerCase(), tCore = core(a.title), tWords = tCore.split(" ").filter(function(w){ return w; });
     var hay = (a.title + " " + a.keywords + " " + a.category).toLowerCase();
+    var hayTok = {}; hay.split(/[^a-z0-9]+/).forEach(function(w){ if (w) hayTok[w] = 1; });
     var score = -1;
     if (t === q) score = 100;
     else if (tCore && tCore === qCore) score = 96;
-    else if (qCore && core(a.title.split(":")[0]).indexOf(qCore) !== -1) score = 84;
+    else if (qCore && (" " + core(a.title.split(":")[0]) + " ").indexOf(" " + qCore + " ") !== -1) score = 84;
     else if (t.length > 3 && q.indexOf(t) !== -1) score = 80;
     else {
       var inTitle = qWords.filter(function(w){ return tWords.indexOf(w) !== -1; }).length;
-      var inHay = qWords.filter(function(w){ return hay.indexOf(w) !== -1; }).length;
+      var inHay = qWords.filter(function(w){ return hayTok[w]; }).length;
       if (qWords.length && inTitle === qWords.length) score = 72;
       else if (qWords.length > 1 && inHay === qWords.length && inTitle > 0) score = 50 + inTitle;
       else if (qWords.length === 1 && inTitle === 1) score = 60;
@@ -714,7 +715,7 @@ function showLibraryArticle(id){
   readerBody.innerHTML =
     '<div class="reader-hero"><span class="badge badge-our">✓ Our Article — written for Pastloom</span><h1>' + esc(a.title) + '</h1><div class="wdesc">' + esc(a.category) + ' · Simple English · Our own article, not copied from Wikipedia</div></div>' +
     '<div style="padding:14px 18px 0"><div style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;max-width:860px;margin:0 auto"><label for="trSel" style="display:block;font-weight:700;margin-bottom:8px">🌐 Read in your language</label><select id="trSel" style="width:100%;max-width:420px;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:inherit;font:inherit"><option value="">Choose your language…</option></select><p style="margin:8px 0 0;font-size:.86rem;color:var(--ink-soft)">This article is written in English. Choose a language to open an automatic translation by Google Translate. Automatic translations can sometimes get historical names and dates wrong — for full accuracy, read the original English article.</p></div></div>' +
-    (a.img ? '<figure class="artfig"><img src="' + esc(a.img.src) + '" alt="' + esc(a.img.alt || a.title) + '" /><figcaption>' + esc(a.img.cap || "") + '<span class="credit">Image: ' + (a.img.by ? esc(a.img.by) + ' · ' : "") + esc(a.img.lic || "") + (a.img.page ? ' · Wikimedia Commons' : "") + '</span></figcaption></figure>' : "") +
+    (a.img ? '<figure class="artfig"><img src="' + esc(a.img.src) + '" alt="' + esc(a.img.alt || a.title) + '"' + (a.img.pos ? ' style="object-position:' + esc(a.img.pos) + '"' : '') + ' /><figcaption>' + esc(a.img.cap || "") + '<span class="credit">Image: ' + (a.img.by ? esc(a.img.by) + ' · ' : "") + esc(a.img.lic || "") + (a.img.page ? ' · Wikimedia Commons' : "") + '</span></figcaption></figure>' : "") +
     '<div class="article"><h2>Simple explanation</h2>' + a.simple.map(function(p){ return "<p>" + esc(p) + "</p>"; }).join("") + "</div>" +
     '<div style="padding:0 18px"><div class="keyfacts" style="margin-left:auto;margin-right:auto"><h3>Key facts</h3><dl>' + facts + "</dl></div></div>" +
     '<div class="article">' + secs + "</div>" +
