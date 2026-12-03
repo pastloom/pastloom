@@ -681,9 +681,30 @@ function findLibrary(q){
         if (qWords.length && qWords.every(function(w){ return tokSet[w]; })) score = 46;
       }
     }
+    /* Overview first: for a single generic word, prefer the "History of X" overview
+       over a specific instance (e.g. "ship" -> History of Ships and Sailing, not
+       The Chinese Junk Ship). Only when the word IS the topic ("History of Ships
+       and Sailing"), not a sub-topic ("History of Horse Racing", "History of War
+       Photography"). */
+    if (score >= 0 && qWords.length === 1) {
+      var tw = t.split(" ");
+      if (tw.length > 2 && tw[0] === "history" && tw[1] === "of") {
+        var topic = tw[2];
+        var sing = (topic.length > 3 && topic.slice(-1) === "s" && topic.slice(-2) !== "ss") ? topic.slice(0, -1) : topic;
+        if (sing === qWords[0] && (tw.length === 3 || tw[3] === "and")) score += 10;
+      }
+    }
     if (score >= 0) scored.push({ a: a, s: score });
   });
   scored.sort(function(x, y){ return (y.s - x.s) || (x.a.title.length - y.a.title.length); });
+  /* Famous-name first: a bare surname usually means the most famous bearer
+     (e.g. "Gandhi" -> Mahatma Gandhi, not Indira Gandhi). */
+  var PRIMARY = { "gandhi": "mahatma-gandhi" };
+  if (PRIMARY[qCore]) {
+    for (var pi = 0; pi < scored.length; pi++) {
+      if (scored[pi].a.id === PRIMARY[qCore]) { var top = scored.splice(pi, 1)[0]; scored.unshift(top); break; }
+    }
+  }
   return scored.slice(0, 12).map(function(x){ return x.a; });
 }
 function findLibraryByTitle(title){
